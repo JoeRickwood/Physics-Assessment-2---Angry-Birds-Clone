@@ -3,6 +3,7 @@
 
 const inline float g_sizeScale = 100.0f;
 const inline b2Vec2 g_gravity(0.0f, 9.81f);
+const inline float g_timeStep = 1.0f / 60.0f;
 
 inline float DegToRad(float _degrees) 
 {
